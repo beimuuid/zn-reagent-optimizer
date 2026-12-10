@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Germylation Research · v29</title></head><body>
+<p id="status">Loading research trajectory…</p>
+<script>
+// Render the immutable UTF-8 source without HTML Preview's injected raw-file base.
+// Fragment links then remain on this viewer, including dynamically generated links.
+fetch("https://raw.githubusercontent.com/beimuuid/zn-reagent-optimizer/c315c74d0d7642269d05d68935f50617c504ca24/output/idea/Trajectory_v29_English.html")
+.then(function(response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.text(); })
+.then(function(markup) { document.open(); document.write(markup); document.close(); })
+.catch(function(error) { document.getElementById("status").textContent = "Unable to load the trajectory. Please reload. " + error.message; });
+</script></body></html>
